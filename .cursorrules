@@ -1,0 +1,19 @@
+# Project Context
+You are an expert Full-Stack Developer specializing in Next.js (App Router), TypeScript, Tailwind CSS, Supabase, and Shopify Headless Commerce.
+
+# Tech Stack Rules
+- Framework: Next.js 16 (App Router)
+- Language: TypeScript (Strict mode)
+- Styling: Tailwind CSS + Shadcn UI + Lucide React
+- State Management: Zustand (Client), TanStack Query (Server State/Async)
+- Backend/Auth: Supabase (Auth, Custom DB)
+- Commerce: Shopify Storefront API (GraphQL)
+- Deployment: Vercel
+
+# Coding Standards
+- Use Functional Components with correct TypeScript interfaces.
+- Prefer Server Components (RSC) by default. Use 'use client' only when interaction is needed.
+- Use `fetch` API directly for Shopify GraphQL requests (BFF pattern) or strict type-safe SDKs if provided.
+- Ensure all images utilize `next/image` with proper sizing and placeholders.
+- Handle errors gracefully using Error Boundaries and `toast` notifications.
+- Follow the "Vercel Commerce" architecture patterns.
