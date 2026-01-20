@@ -37,15 +37,9 @@
 
 ### Vercel 원클릭 배포
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/sbbtt/shopify-headless)
+깃허브 리포지토리와 Vercel 연동으로 실시간 자동배포 및 버전관리
 
-1. 위 버튼을 클릭하여 Vercel에 프로젝트 import
-2. 환경 변수 설정:
-   - `NEXT_PUBLIC_SUPABASE_URL`
-   - `NEXT_PUBLIC_SUPABASE_ANON_KEY`
-   - `NEXT_PUBLIC_SHOPIFY_STORE_DOMAIN`
-   - `SHOPIFY_STOREFRONT_ACCESS_TOKEN`
-3. Deploy 클릭!
+현재 기능구현 단계로 배포 이전입니다.
 
 ## 📁 프로젝트 구조
 
